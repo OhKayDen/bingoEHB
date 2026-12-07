@@ -1,8 +1,8 @@
 {
   "teams": {
     "Charlie": 1394.42,
-    "Naaz": 770.1,
     "Sick": 496.7,
+    "Naaz": 477.0,
     "Rubiks": 0,
     "Nadia": 0
   },
@@ -35,7 +35,7 @@
     {
       "username": "sunhye",
       "team": "Naaz",
-      "ehb": 293.1
+      "ehb": 0
     },
     {
       "username": "carelynn",
