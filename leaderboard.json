@@ -1,9 +1,9 @@
 {
   "teams": {
-    "Sick": 1431.01,
-    "Charlie": 1395.85,
+    "Charlie": 1397.57,
+    "Sick": 496.7,
     "Naaz": 477.0,
-    "Rubiks": 104.07,
+    "Rubiks": 0,
     "Nadia": 0
   },
   "individuals": [
@@ -60,7 +60,7 @@
     {
       "username": "zardua",
       "team": "Charlie",
-      "ehb": 458.66
+      "ehb": 460.38
     },
     {
       "username": "letharil",
@@ -115,12 +115,12 @@
     {
       "username": "MF Sofaking",
       "team": "Sick",
-      "ehb": 636.17
+      "ehb": 0
     },
     {
       "username": "cba to tob",
       "team": "Sick",
-      "ehb": 25.62
+      "ehb": 0
     },
     {
       "username": "natattack99",
@@ -130,12 +130,12 @@
     {
       "username": "speedstickoi",
       "team": "Sick",
-      "ehb": 272.47
+      "ehb": 0
     },
     {
       "username": "picklednut",
       "team": "Sick",
-      "ehb": 0.05
+      "ehb": 0
     },
     {
       "username": "yn d",
@@ -145,12 +145,12 @@
     {
       "username": "rubiksbewb",
       "team": "Rubiks",
-      "ehb": 51.64
+      "ehb": 0
     },
     {
       "username": "LeafYesOk",
       "team": "Rubiks",
-      "ehb": 52.43
+      "ehb": 0
     },
     {
       "username": "Grunt_boi",
