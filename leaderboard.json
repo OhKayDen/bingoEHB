@@ -1,10 +1,10 @@
 {
   "teams": {
-    "Charlie": 1431.13,
-    "Nadia": 1078.65,
+    "Sick": 1442.11,
+    "Charlie": 1434.84,
     "Naaz": 778.22,
-    "Sick": 776.05,
-    "Rubiks": 303.74
+    "Rubiks": 252.23,
+    "Nadia": 0
   },
   "individuals": [
     {
@@ -55,12 +55,12 @@
     {
       "username": "baltimore md",
       "team": "Charlie",
-      "ehb": 763.62
+      "ehb": 765.34
     },
     {
       "username": "zardua",
       "team": "Charlie",
-      "ehb": 487.09
+      "ehb": 489.08
     },
     {
       "username": "letharil",
@@ -115,12 +115,12 @@
     {
       "username": "MF Sofaking",
       "team": "Sick",
-      "ehb": 0
+      "ehb": 640.44
     },
     {
       "username": "cba to tob",
       "team": "Sick",
-      "ehb": 0
+      "ehb": 25.62
     },
     {
       "username": "natattack99",
@@ -180,12 +180,12 @@
     {
       "username": "isseioppai",
       "team": "Rubiks",
-      "ehb": 11.31
+      "ehb": 0
     },
     {
       "username": "dojuu",
       "team": "Rubiks",
-      "ehb": 40.2
+      "ehb": 0
     },
     {
       "username": "chef98",
@@ -195,32 +195,32 @@
     {
       "username": "nadiars",
       "team": "Nadia",
-      "ehb": 140.12
+      "ehb": 0
     },
     {
       "username": "tommy terror",
       "team": "Nadia",
-      "ehb": 131.61
+      "ehb": 0
     },
     {
       "username": "alexyae",
       "team": "Nadia",
-      "ehb": 607.93
+      "ehb": 0
     },
     {
       "username": "olyae",
       "team": "Nadia",
-      "ehb": 174.74
+      "ehb": 0
     },
     {
       "username": "muse",
       "team": "Nadia",
-      "ehb": 16.66
+      "ehb": 0
     },
     {
       "username": "p15m",
       "team": "Nadia",
-      "ehb": 7.59
+      "ehb": 0
     },
     {
       "username": "I hawk tuahh",
