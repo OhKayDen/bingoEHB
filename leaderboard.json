@@ -1,9 +1,9 @@
 {
   "teams": {
-    "Sick": 1442.11,
     "Charlie": 1434.84,
     "Naaz": 778.22,
-    "Rubiks": 252.23,
+    "Sick": 496.7,
+    "Rubiks": 0,
     "Nadia": 0
   },
   "individuals": [
@@ -115,12 +115,12 @@
     {
       "username": "MF Sofaking",
       "team": "Sick",
-      "ehb": 640.44
+      "ehb": 0
     },
     {
       "username": "cba to tob",
       "team": "Sick",
-      "ehb": 25.62
+      "ehb": 0
     },
     {
       "username": "natattack99",
@@ -130,12 +130,12 @@
     {
       "username": "speedstickoi",
       "team": "Sick",
-      "ehb": 279.3
+      "ehb": 0
     },
     {
       "username": "picklednut",
       "team": "Sick",
-      "ehb": 0.05
+      "ehb": 0
     },
     {
       "username": "yn d",
@@ -145,22 +145,22 @@
     {
       "username": "rubiksbewb",
       "team": "Rubiks",
-      "ehb": 51.64
+      "ehb": 0
     },
     {
       "username": "LeafYesOk",
       "team": "Rubiks",
-      "ehb": 52.43
+      "ehb": 0
     },
     {
       "username": "Grunt_boi",
       "team": "Rubiks",
-      "ehb": 1.04
+      "ehb": 0
     },
     {
       "username": "liloyangboy",
       "team": "Rubiks",
-      "ehb": 80.03
+      "ehb": 0
     },
     {
       "username": "toobit",
@@ -170,12 +170,12 @@
     {
       "username": "kniferage6",
       "team": "Rubiks",
-      "ehb": 3.01
+      "ehb": 0
     },
     {
       "username": "mr reporter",
       "team": "Rubiks",
-      "ehb": 64.08
+      "ehb": 0
     },
     {
       "username": "isseioppai",
